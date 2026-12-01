@@ -1,0 +1,19 @@
+name: fullstack-production
+
+services:
+  frontend:
+    ports: !reset
+      - "127.0.0.1:8080:80"
+
+  prometheus:
+    ports: !reset []
+
+  grafana:
+    ports: !reset
+      - "127.0.0.1:3000:3000"
+
+  loki:
+    ports: !reset []
+
+  api:
+    ports: !reset []
